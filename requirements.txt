@@ -1,0 +1,9 @@
+pandas
+numpy
+pyarrow
+requests
+huggingface_hub
+yfinance
+scikit-learn
+matplotlib
+jupyter

@@ -1,0 +1,35 @@
+{
+  "n_train": 959,
+  "n_val": 390,
+  "n_test": 635,
+  "alphaB": 0.3,
+  "alphaC": 1,
+  "baseline_slope": 0.8504992210649547,
+  "test": {
+    "0: predict mean": {
+      "MSE": 0.3665,
+      "R2": -0.1817,
+      "MSE vs A": 0.9774
+    },
+    "A: past vol": {
+      "MSE": 0.1853,
+      "R2": 0.4024,
+      "MSE vs A": 0.0
+    },
+    "B: text only": {
+      "MSE": 0.3026,
+      "R2": 0.0243,
+      "MSE vs A": 0.6326
+    },
+    "C: past vol + text": {
+      "MSE": 0.1822,
+      "R2": 0.4125,
+      "MSE vs A": -0.0169
+    }
+  },
+  "mse_diff_A_minus_C": 0.0031,
+  "ci95": [
+    -0.0005,
+    0.0067
+  ]
+}
