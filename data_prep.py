@@ -15,7 +15,7 @@ Pipeline (each stage caches its output in data/, so re-runs are fast):
 Run:  python data_prep.py            (first run streams ~5 GB; expect 20–40 min)
       python data_prep.py --refresh  (ignore caches and rebuild everything)
 
-WHY THESE CHOICES (see LEARNING_GUIDE.md for more):
+WHY THESE CHOICES:
   * Exact filing dates, not fiscal-year guesses: the text becomes public on the
     filing date, so that is the earliest moment a model could use it. Anchoring
     both volatility windows on that date is what prevents look-ahead leakage.
